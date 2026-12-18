@@ -17,5 +17,3 @@
 ## How to run
 Install the libraries from `requirements.txt` in the main folder, then open the notebooks in Jupyter or Google Colab and run all cells.
 
-## What I learned
-(Write 3 to 4 lines in your own words here after finishing the code.)
